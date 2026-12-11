@@ -3,7 +3,7 @@
    no network at all. Two rules keep it from getting stuck on an old build:
    the page is fetched from the network first whenever there is one, and the page also
    asks the server for its own file on every visit to notice a newer build. */
-const CACHE = 'masareef-v82';
+const CACHE = 'masareef-v83';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './doodles.png', './money.png'];
 
 self.addEventListener('install', e => {
