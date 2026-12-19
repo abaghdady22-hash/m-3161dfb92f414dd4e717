@@ -1,6 +1,6 @@
 {
-  "name": "مصاريفي",
-  "short_name": "مصاريفي",
+  "name": "Expense Tracking",
+  "short_name": "Expense",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",

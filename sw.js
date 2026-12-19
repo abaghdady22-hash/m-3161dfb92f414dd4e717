@@ -1,9 +1,9 @@
-/* مصاريفي — offline shell.
+/* Expense Tracking — offline shell.
    The app itself lives in index.html, so caching the shell is what makes it open with
    no network at all. Two rules keep it from getting stuck on an old build:
    the page is fetched from the network first whenever there is one, and the page also
    asks the server for its own file on every visit to notice a newer build. */
-const CACHE = 'masareef-v119';
+const CACHE = 'expense-tracking-v120';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './doodles.png', './money.png'];
 
 self.addEventListener('install', e => {
@@ -42,7 +42,7 @@ self.addEventListener('fetch', e => {
             } catch {
                 const hit = (await c.match(req)) || (await c.match('./index.html')) || (await c.match('./'));
                 if (hit) return hit;
-                return new Response('<!doctype html><meta charset="utf-8"><title>مصاريفي</title><p style="font:16px system-ui;padding:24px;text-align:center">مفيش نت ومفيش نسخة محفوظة. افتح التطبيق مرة والنت شغال.</p>', { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+                return new Response('<!doctype html><meta charset="utf-8"><title>Expense Tracking</title><p style="font:16px system-ui;padding:24px;text-align:center">مفيش نت ومفيش نسخة محفوظة. افتح التطبيق مرة والنت شغال.</p>', { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
             }
         })());
         return;
